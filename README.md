@@ -7,6 +7,8 @@
 
 **The most comprehensive collection of scraping APIs on GitHub** - 2,622 ready-to-use scraping APIs for extracting data from websites, social media, e-commerce platforms, and more.
 
+<sub>Disclosure: Some links in this repo are affiliate links. If you sign up through them, I may earn a commission at no extra cost to you.</sub>
+
 ---
 
 ### 📊 Repository Stats
